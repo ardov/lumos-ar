@@ -2,7 +2,9 @@
 
 Move light between lamps with your hands on Meta Quest 3. Place a marker on each lamp, pull light into your palm, then send it to another lamp.
 
-Lumos AR runs offline with three simulated lights. It does not control physical lamps unless you [connect a light provider](#connect-your-own-lights).
+![A hand pulls purple light from a floor lamp and throws it into a lamp above the sofa.](docs/light-transfer.gif)
+
+The clip shows real lamps. This demo runs offline with three simulated lights. To control your own lamps, [connect a light provider](#connect-your-own-lights).
 
 ## Build and run
 
