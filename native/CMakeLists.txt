@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+project(lumos_ar)
+find_package(OpenXR REQUIRED CONFIG)
+add_library(lumos_ar SHARED lumos_ar.cpp)
+target_compile_features(lumos_ar PRIVATE cxx_std_17)
+target_compile_definitions(lumos_ar PRIVATE XR_USE_PLATFORM_ANDROID XR_USE_GRAPHICS_API_OPENGL_ES)
+target_link_libraries(lumos_ar OpenXR::openxr_loader EGL GLESv3 android log jnigraphics aaudio)
