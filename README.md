@@ -105,3 +105,7 @@ The project includes only the simulated provider.
 ## Run tests
 
 Run `./tests/check.sh` on a computer with a C++17 compiler and JDK 17 or 21. The tests use simulated hand poses and lights. They check gestures, placement, hand masks, group commands and how the app handles delayed or missing replies.
+
+## License
+
+Lumos AR is available under the [MIT License](LICENSE).
